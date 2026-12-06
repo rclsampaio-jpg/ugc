@@ -12,7 +12,7 @@ a{color:inherit;text-decoration:none}
 .vid:hover{transform:translateY(-4px)}
 .vid{transition:transform .25s}
 
-*{box-sizing:border-box} h1,h2{overflow-wrap:anywhere} @media(max-width:600px){h1{font-size:56px!important}h2{font-size:36px!important}}@media(max-width:700px){.g3{grid-template-columns:repeat(2,1fr)!important}.g2{grid-template-columns:1fr!important}}</style></head><body>
+*{box-sizing:border-box} h1,h2{overflow-wrap:anywhere} @media(max-width:600px){h1{font-size:56px!important}h2{font-size:36px!important}}@media(max-width:700px){.g3{grid-template-columns:1fr!important}.g2{grid-template-columns:1fr!important}}</style></head><body>
 <div style="width:100%;box-sizing:border-box;overflow:hidden">
 
 <div style="max-width:1200px;margin:0 auto;padding:28px 32px;display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center">
@@ -50,7 +50,7 @@ a{color:inherit;text-decoration:none}
 <div style="font-size:13px;letter-spacing:.22em;text-transform:uppercase;color:#b76e79"><span data-t="wk1"></span></div>
 <h2 style="font-family:'Playfair Display',serif;font-weight:500;font-size:52px;margin:12px 0 10px"><span data-t="wk2"></span></h2>
 <p style="font-size:18px;font-weight:300;margin:0 0 44px;max-width:560px;line-height:1.6"><span data-t="wk3"></span></p>
-<div style="display:grid;grid-template-columns:repeat(5,1fr);gap:28px 16px" class="g3 vgrid" data-x="">
+<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:36px 28px;align-items:start" class="g3 vgrid" data-x="">
 <div id="vids" style="display:contents"></div>
 </div>
 </div>
@@ -124,7 +124,7 @@ const SV={en:[['01','UGC for paid ads','Vertical videos built for TikTok, Instag
 function render(){const t=T[lang];document.documentElement.lang=lang;
 document.querySelectorAll('[data-t]').forEach(e=>e.innerHTML=t[e.dataset.t]);
 document.querySelectorAll('[data-s]').forEach(e=>e.textContent=S[e.dataset.s]);
-document.getElementById('vids').innerHTML=R.map((r,k)=>{const cap=`<div style="padding:12px 4px 0"><div style="font-family:'Playfair Display',serif;font-size:17px;line-height:1.3">${r[4]}</div></div>`;if(r[2])return `<div><video src="${r[2]}" poster="${r[1]}" controls playsinline preload="none" style="width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:20px;background:#1e1715;display:block"></video>${cap}</div>`;const code=r[0].split('/').filter(Boolean).pop();return `<div><iframe src="https://www.instagram.com/reel/${code}/embed/" loading="lazy" allowfullscreen scrolling="no" style="width:100%;height:520px;border:0;border-radius:20px;background:#faf8f5;display:block"></iframe>${cap}</div>`}).join('');
+document.getElementById('vids').innerHTML=R.map((r,k)=>{const cap=`<div style="padding:12px 4px 0"><div style="font-family:'Playfair Display',serif;font-size:17px;line-height:1.3">${r[4]}</div></div>`;if(r[2])return `<div><video src="${r[2]}" poster="${r[1]}" controls playsinline preload="none" style="width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:20px;background:#1e1715;display:block"></video>${cap}</div>`;const code=r[0].split('/').filter(Boolean).pop();return `<div><iframe src="https://www.instagram.com/reel/${code}/embed/" loading="lazy" allowfullscreen scrolling="no" style="width:100%;height:720px;border:0;border-radius:20px;background:#faf8f5;display:block"></iframe>${cap}</div>`}).join('');
 document.getElementById('svcs').innerHTML=SV[lang].map(x=>{const s={n:x[0],t:x[1],d:x[2]};return `
 <div style="border:1px solid #e8b4a0;border-radius:20px;padding:32px 28px">
 <div style="font-family:'Playfair Display',serif;font-size:30px;color:#d4af37">${s.n}</div>
