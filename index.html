@@ -50,7 +50,7 @@ a{color:inherit;text-decoration:none}
 <div style="font-size:13px;letter-spacing:.22em;text-transform:uppercase;color:#b76e79"><span data-t="wk1"></span></div>
 <h2 style="font-family:'Playfair Display',serif;font-weight:500;font-size:52px;margin:12px 0 10px"><span data-t="wk2"></span></h2>
 <p style="font-size:18px;font-weight:300;margin:0 0 44px;max-width:560px;line-height:1.6"><span data-t="wk3"></span></p>
-<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:22px" class="g3 vgrid" data-x="">
+<div style="display:grid;grid-template-columns:repeat(4,1fr);gap:20px" class="g3 vgrid" data-x="">
 <div id="vids" style="display:contents"></div>
 </div>
 </div>
@@ -118,7 +118,7 @@ pt:{other:'EN',nav1:'Trabalhos',nav2:'Por que bilíngue',nav3:'Serviços',nav4:'
 let lang=new URLSearchParams(location.search).get('lang')==='pt'?'pt':'en';
 const fmt=n=>n>=1000?(n/1000).toFixed(n>=100000?0:1).replace('.0','')+'K':String(n);
 const bgs=['linear-gradient(160deg,#e8b4a0,#b76e79)','linear-gradient(160deg,#2c221e,#b76e79)','linear-gradient(160deg,#c9a097,#a35d68)','linear-gradient(160deg,#d4af37,#a35d68)','linear-gradient(160deg,#b76e79,#1e1715)','linear-gradient(160deg,#e8b4a0,#a35d68)'];
-const R=[["https://www.instagram.com/reels/De9nCX5IDnj/", "new0.jpg", "@ohairdela", "Você não acreditaria que em apenas 8 meses meu cabelo se transformou com UM produto"], ["https://www.instagram.com/reels/DgQZouZsFKe/", "", "@renatasmilesoficial", "As loiras já conheciam esse segredo há ANOS e ninguém pensou em me avisar que dava pra aplicar a mesma lógica nos dentes?!"], ["https://www.instagram.com/reels/DgPxlmnskgp/", "", "@renatasmilesoficial", "De que adianta ter 300 fotos na galeria se você só gosta das 3 em que tá de boca fechada?"]];
+const R=[["https://www.instagram.com/reels/De9nCX5IDnj/", "new0.jpg", "@ohairdela", "Você não acreditaria que em apenas 8 meses meu cabelo se transformou com UM produto"], ["https://www.instagram.com/reels/DgF99ylxLDz/","new3.jpg","@ohairdela","GRWM: rotina capilar de preguiçosa"],["https://www.instagram.com/reels/DgQZouZsFKe/", "", "@renatasmilesoficial", "As loiras já conheciam esse segredo há ANOS e ninguém pensou em me avisar que dava pra aplicar a mesma lógica nos dentes?!"], ["https://www.instagram.com/reels/DgPxlmnskgp/", "", "@renatasmilesoficial", "De que adianta ter 300 fotos na galeria se você só gosta das 3 em que tá de boca fechada?"]];
 const S={a:'4.1K',b:'271K+',c:'95K',d:'8,767'};
 const SV={en:[['01','UGC for paid ads','Vertical videos built for TikTok, Instagram and Meta ads, with a strong hook and a clear call to action.'],['02','Reviews and demos','Honest product reviews, tutorials and routines that feel like a friend recommending something.'],['03','Hooks and versions','Several hooks and cuts of the same video to test, plus raw footage if you need it.'],['04','Portuguese and English','Same product, different audiences. Native Brazilian Portuguese and English.']],pt:[['01','UGC para anúncios','Vídeos verticais para anúncios no TikTok, Instagram e Meta, com gancho forte e chamada clara para ação.'],['02','Reviews e demonstrações','Reviews honestos, tutoriais e rotinas que parecem uma amiga indicando.'],['03','Ganchos e versões','Vários ganchos e cortes do mesmo vídeo para testar, com material bruto se precisar.'],['04','Português e inglês','Mesmo produto, públicos diferentes. Português do Brasil nativo e inglês.']]};
 function render(){const t=T[lang];document.documentElement.lang=lang;
